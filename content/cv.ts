@@ -32,7 +32,7 @@ export const experience: Role[] = [
   },
   {
     org: "Kaden Health",
-    title: "AI Platform Engineer",
+    title: "Machine Learning Engineer",
     location: "Remote",
     period: "Jul 2019 – Aug 2021",
     bullets: [
@@ -42,7 +42,7 @@ export const experience: Role[] = [
   },
   {
     org: "CGMAX",
-    title: "AI Platform Engineer",
+    title: "Machine Learning Engineer",
     location: "New York, NY",
     period: "Jan 2018 – Jul 2019",
     bullets: [
